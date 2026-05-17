@@ -47,7 +47,7 @@ const Skills = () => {
                   <motion.span
                     key={i}
                     whileHover={{ scale: 1.1, color: '#00f3ff', borderColor: '#00f3ff' }}
-                    className="px-4 py-2 bg-black border border-gray-800 text-gray-400 font-mono text-sm transition-colors cursor-default"
+                    className="px-4 py-2 bg-black border border-gray-800 text-gray-200 font-mono text-sm transition-colors cursor-default"
                   >
                     {skill}
                   </motion.span>

@@ -32,7 +32,7 @@ const Blog = () => {
                 <ExternalLink size={20} className="text-gray-500 group-hover:text-cyber-cyan transition-colors shrink-0 ml-4" />
               </div>
               
-              <p className="text-gray-400 font-mono text-sm mb-4">
+              <p className="text-gray-300 font-mono text-sm mb-4">
                 Exploring the fundamental mathematical principles that drive modern neural networks and deep learning architectures. Published on Medium.
               </p>
               

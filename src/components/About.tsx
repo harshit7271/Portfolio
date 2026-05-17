@@ -15,7 +15,7 @@ const About = () => {
           whileInView={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.8 }}
           viewport={{ once: true }}
-          className="cyber-card font-mono text-gray-300 leading-relaxed overflow-hidden"
+          className="cyber-card font-mono text-gray-200 leading-relaxed overflow-hidden"
         >
           <div className="flex gap-2 mb-4 border-b border-cyber-purple/20 pb-2">
             <div className="w-3 h-3 rounded-full bg-red-500/50"></div>

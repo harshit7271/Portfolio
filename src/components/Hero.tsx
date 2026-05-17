@@ -51,7 +51,7 @@ const Hero = () => {
 
         <motion.p 
           variants={itemVariants}
-          className="text-lg md:text-2xl font-mono text-gray-400 max-w-2xl mx-auto mb-10"
+          className="text-lg md:text-2xl font-mono text-gray-200 max-w-2xl mx-auto mb-10"
         >
           <span className="text-cyber-purple">{'>'}</span> AI/ML ENGINEER <br />
           <span className="text-cyber-purple">{'>'}</span> COMPUTER VISION

@@ -21,13 +21,14 @@
 
 @layer base {
   body {
-    @apply bg-cyber-black text-white selection:bg-cyber-cyan selection:text-black;
+    @apply bg-cyber-black text-white/90 selection:bg-cyber-cyan selection:text-black;
     font-family: 'Inter', sans-serif;
     overflow-x: hidden;
+    font-size: 16px;
   }
 
   h1, h2, h3, h4, h5, h6 {
-    @apply font-mono uppercase tracking-widest;
+    @apply font-mono uppercase tracking-widest text-white;
   }
 }
 

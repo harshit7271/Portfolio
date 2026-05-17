@@ -64,7 +64,7 @@ const Experience = () => {
                   </span>
                 </div>
                 
-                <ul className="space-y-3 font-mono text-sm text-gray-400">
+                <ul className="space-y-3 font-mono text-sm text-gray-200">
                   {exp.description.map((item, i) => (
                     <li key={i} className="flex gap-2">
                       <span className="text-cyber-cyan">{'>'}</span>

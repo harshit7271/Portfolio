@@ -66,7 +66,7 @@ const Projects = () => {
                 {project.title}
               </h3>
               
-              <p className="text-gray-400 font-mono text-sm mb-6 line-clamp-3">
+              <p className="text-gray-300 font-mono text-sm mb-6 line-clamp-3">
                 {project.description}
               </p>
 

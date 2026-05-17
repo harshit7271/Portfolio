@@ -6,7 +6,7 @@ const Footer = () => {
       <div className="max-w-4xl mx-auto text-center">
         <h2 className="text-4xl font-black mb-8 neon-text-cyan glitch-text" data-text="GET IN TOUCH">GET IN TOUCH</h2>
         
-        <p className="text-gray-400 font-mono mb-12 max-w-xl mx-auto">
+        <p className="text-gray-300 font-mono mb-12 max-w-xl mx-auto">
           Currently seeking new opportunities in AI/ML and Full-Stack development. 
           My inbox is always open for interesting projects or a simple 'hello'.
         </p>
